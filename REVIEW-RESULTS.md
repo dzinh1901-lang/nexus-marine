@@ -1,0 +1,8 @@
+# Nexus Marine R01 · Review results
+
+- Implementation used parallel GPT-6.2 Sol workers for fleet/catalogue, product-specific enquiry persistence, and responsive visual design; the coordinating build integrated these lanes in one Node application.
+- Node 24.24; syntax checks and 12 automated tests passed. The tests cover model identity and source labelling, search aliases, chapters/spreads, comparison with original measurement bases, durable SQLite receipts, duplicate prevention across restarts, invalid/stale request validation, closed research forms, and private staff queue authorization.
+- In the browser, searched the former name “Pilot 15,” opened 1551 Pilot, submitted a synthetic test-only interest request, and saw the persisted reference. Confirmed chapter navigation and loaded the illustrative homepage. Staff queue verification used a separate isolated test fixture with an explicit test password.
+- Browser screenshots show the private review and synthetic receipt only. No customer data, production credentials, or database files are bundled. The three SVGs are designed for this site as illustrative concept art, not engineering geometry or product photography.
+- All 20 concept records and one research entry have distinct routes. Priority visual/specification detail: 1551 Pilot, 1771 and 5353 Fisher. 2662 Electric Tug and Electric Foil do not accept requests.
+- Responsive styles and keyboard controls are implemented; the visual browser pass was desktop, not a formal multi-device or WCAG audit. Production hosting, CRM, approved media, pricing, quote/order workflow, bookings and delivered-vessel registration are outside this first milestone. No Vercel or existing Group/Aurelean change.

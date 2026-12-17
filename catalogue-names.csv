@@ -1,0 +1,29 @@
+category,legacy_name,display_name,canonical_slug,length_reference,naming_basis,scope
+Tenders & chase,1771,1771,1771,7.10 m overall,Legacy signature; 7.1 m family origin,Fleet concept
+Tenders & chase,1771 Carbon,1771 Carbon,1771-carbon,8.50 m nominal overall,Retain family name; not a 7.1 m hull,Fleet concept
+Tenders & chase,CB42,2424 Chase,cb42,12.80 m hull only,42 ft class,Fleet concept
+Sportfishing,Fish 35,5353 Fisher,fish-35,10.60 m concept length,35 ft class,Fleet concept
+Sportfishing,SF38,8383 Sportfisher,sf38,11.58 m hull only,38 ft class,Fleet concept
+Sportfishing,SF44,4444 Sportfisher,sf44,13.41 m hull only,44 ft class,Fleet concept
+Maritime safety & support,JT71-P,1717 Harbour Transfer,jt71-p,7.10 m overall study,7.1 m → 71 decimetres; repeat reversed 71,Fleet concept
+Maritime safety & support,P38,8383 Safety,p38,11.58 m hull only,38 ft class,Fleet concept
+Maritime safety & support,P44,4444 Safety,p44,13.41 m hull only,44 ft class,Fleet concept
+Pilot boats,1414,1414,1414,41 ft overall,Legacy signature; 41 ft class. Display role as Pilot.,Fleet concept
+Pilot boats,Pilot 13,1331 Pilot,pilot-13,13.20 m bare hull,13 m class,Fleet concept
+Pilot boats,Pilot 15,1551 Pilot,pilot-15,15.00 m bare hull,15 m class,Fleet concept
+Pilot boats,Pilot 18,1881 Pilot,pilot-18,17.50 m bare hull,18 m class,Fleet concept
+Pilot boats,Pilot 22,2222 Pilot,pilot-22,22.00 m bare hull,22 m class,Fleet concept
+Harbour & cabin,Harbour 31,1313 Harbour,harbour-31,9.45 m nominal length,31 ft class,Fleet concept
+Harbour & cabin,Service 36,6363 Service,service-36,11.00 m study length,36 ft class,Fleet concept
+Harbour & cabin,Response 42,2424 Response,response-42,12.80 m study length,42 ft class,Fleet concept
+Harbour & cabin,Cabin 42 WAC,2424 Walkaround,cabin-42-wac,12.80 m study length,42 ft class,Fleet concept
+Harbour & cabin,Cabin 42 FC,2424 Full Cabin,cabin-42-fc,12.80 m study length,42 ft class,Fleet concept
+Electric towage,ET26,2662 Electric Tug,et26,26.0 m over fenders,26 m class; same record in both catalogues,Fleet concept
+Research,Electric Foil,1331 Foil,electric-foil,12.80 m study envelope,13 m class; research only,Research only
+Electric development,EW16,1661 Electric Utility,ew16,Pending confirmation as engineering dimension,16 m class working proposal,Private development only
+Electric development,EC20,2002 Electric Cargo,ec20,Pending confirmation as engineering dimension,20 class suggested by study ID; length to verify,Private development only
+Electric development,EM12,1221 Electric Mooring,em12,Pending confirmation as engineering dimension,12 class suggested by study ID; length to verify,Private development only
+Electric development,EP15,1551 Electric Pilot,ep15,Pending confirmation as engineering dimension,15 class suggested by study ID; length to verify; not 1551 Pilot,Private development only
+Electric development,ES24,2442 Electric Service,es24,Pending confirmation as engineering dimension,24 class suggested by study ID; length to verify,Private development only
+Electric development,EF30,3003 Electric Ferry,ef30,Pending confirmation as engineering dimension,30 class suggested by study ID; length to verify,Private development only
+Research,TX18M HF,TX18M HF,tx18m-hf,18.00 m nominal overall,Retain project identity; distinct monohull,Exterior design confirmed for development only

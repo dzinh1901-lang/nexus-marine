@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720"><defs>
+ <linearGradient id="sea" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#0b2231"/><stop offset="1" stop-color="#256473"/></linearGradient>
+ <linearGradient id="hull" x2="0" y2="1"><stop stop-color="#8fa9a3"/><stop offset=".38" stop-color="#526f71"/><stop offset="1" stop-color="#233b42"/></linearGradient>
+ <linearGradient id="house" x2="0" y2="1"><stop stop-color="#d8dfd0"/><stop offset=".43" stop-color="#aabdb6"/><stop offset="1" stop-color="#53777a"/></linearGradient>
+ <linearGradient id="glass" x2="1" y2="1"><stop stop-color="#375e6b"/><stop offset=".41" stop-color="#9fc1bd"/><stop offset=".45" stop-color="#486f77"/><stop offset="1" stop-color="#142b38"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#84b9b7" stop-opacity=".30"/><stop offset="1" stop-color="#8db5b5" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="27" height="27" patternUnits="userSpaceOnUse"><path d="M0 27V0h27" stroke="#a3c5c7" opacity=".18" fill="none"/></pattern>
+ <pattern id="grain" width="13" height="11" patternUnits="userSpaceOnUse"><path d="M1 1h1M10 7h1m-8 2h1m6-7h1" stroke="#b4cfd2" opacity=".12" fill="none"/></pattern>
+ <linearGradient id="reflection" x2="0" y2="1"><stop stop-color="#bfd9d6" stop-opacity=".25"/><stop offset="1" stop-color="#bfd9d6" stop-opacity="0"/></linearGradient>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#355d70"/><stop offset=".74" stop-color="#759093"/><stop offset="1" stop-color="#abc0b3"/></linearGradient><linearGradient id="water" x2="0" y2="1"><stop stop-color="#3c5f68"/><stop offset="1" stop-color="#0b2432"/></linearGradient><linearGradient id="island" x2="0" y2="1"><stop stop-color="#344f58"/><stop offset="1" stop-color="#162f3e"/></linearGradient><linearGradient id="ship-side" x2="0" y2="1"><stop stop-color="#546b72"/><stop offset=".5" stop-color="#233d4b"/><stop offset="1" stop-color="#142b38"/></linearGradient><pattern id="plan-grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M0 40V0H40" fill="none" stroke="#a2c6c6" opacity=".18"/></pattern><radialGradient id="halo"><stop stop-color="#d2ddd0" stop-opacity=".56"/><stop offset="1" stop-color="#d2ddd0" stop-opacity="0"/></radialGradient></defs><path fill="#102d3b" d="M0 0h1280v720H0z"/><path fill="url(#plan-grid)" d="M0 0h1280v720H0z"/>
+ <path d="M105 540h1059M124 195h1035m-53-55v429M223 140v429" fill="none" stroke="#9ac4c4" opacity=".45" stroke-dasharray="9 12"/>
+ <g transform="translate(55 101) scale(1.58)"><g transform="translate(0 18)">
+<path d="M90 297L117 263Q159 245 239 244L348 243Q517 248 603 225l91-31 20 5-12 24-61 75-28 18-69 9-323 1-69-6-43-10Z" fill="url(#hull)" stroke="#a6c5c8" stroke-width="1.55"/>
+<path d="M98 292l48 12 392 3 77-9 72-54 16-22-44 31-72 23-394 7-69-8Z" fill="#203843"/>
+<path d="M164 267l20-17 42-7 34-39 17-66 23-13 114-2 73 12 25 55 47 28 48 8-17 13-34 10-337 10Z" fill="url(#house)" stroke="#afbfc0" stroke-width="1.4"/>
+<path d="M211 248l32-16 38-32 5-36 179-10 38 42 43 36-102 5-111 3Z" fill="#789598" opacity=".74"/>
+<path d="M273 182l237 1-12-21-30-21-153-1-25 8Z" fill="#152f3a" stroke="#9abdc4" stroke-width="1.2"/>
+<path d="M289 180l12-28 17-3h149l24 17 5 12-44-1-28-4-78 1-17 6Z" fill="url(#glass)"/>
+<path d="M347 144l-3 38m53-41v41m49-40 9 40" stroke="#c2d3d0" opacity=".77"/>
+<path d="M258 149l13-17 37-13 140 2 37 14-17 5-151-4-26 8Z" fill="#e3e2ca" stroke="#c0c2a8" stroke-width="1.25"/>
+<path d="M343 120L358 79l25-1 8 42m-42-16 41-5m-31-20v-14m-16 5h52m-32-12V44m16 29V52" stroke="#a8c8c4" fill="none" stroke-width="1.2"/>
+<path d="M188 244l13-26h47m-27 0-1 15m199-36v33m-18-34 36 1v35m-31-25 22 1" stroke="#dfcfab" fill="none" stroke-width="1.15"/>
+<path d="M553 253q69-12 139-47l8 7-49 61-26 13-43 7-428 5-20-10 43-2Z" fill="#e9ad6c" opacity=".8"/>
+<path d="M253 245l35-4 21-25h26v29m163-19v13m32-9v7m-396 16 33-1" stroke="#f0d8b4" fill="none" stroke-width="1.25"/>
+<path d="M103 304q62 20 173 17h256q59-1 101-13" stroke="#bfd4d2" opacity=".54" fill="none"/>
+</g></g>
+ <g stroke="#ffc38c" fill="none" stroke-width="2"><circle cx="697" cy="388" r="19"/><path d="M697 369V278l115-72h88"/><circle cx="586" cy="339" r="19"/><path d="M586 320V205l-116-50h-91"/><circle cx="415" cy="507" r="19"/><path d="M415 526v70l-92 30h-87"/></g>
+ <g fill="#dfebdf" font-family="monospace" font-size="17" letter-spacing="2"><text x="907" y="210">BOARDING ZONE</text><text x="181" y="158">WHEELHOUSE</text><text x="53" y="632">SERVICE ACCESS</text><text x="820" y="655">ILLUSTRATIVE / NOT TO SCALE</text></g></svg>

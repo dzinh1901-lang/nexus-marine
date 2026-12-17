@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 465" role="img"><title>Illustrative pilot launch profile</title><desc>A working pilot launch in profile, drawn with a rising bow, covered bridge and simplified deck lines.</desc>
+<defs>
+ <linearGradient id="sea" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#0b2231"/><stop offset="1" stop-color="#256473"/></linearGradient>
+ <linearGradient id="hull" x2="0" y2="1"><stop stop-color="#8fa9a3"/><stop offset=".38" stop-color="#526f71"/><stop offset="1" stop-color="#233b42"/></linearGradient>
+ <linearGradient id="house" x2="0" y2="1"><stop stop-color="#d8dfd0"/><stop offset=".43" stop-color="#aabdb6"/><stop offset="1" stop-color="#53777a"/></linearGradient>
+ <linearGradient id="glass" x2="1" y2="1"><stop stop-color="#375e6b"/><stop offset=".41" stop-color="#9fc1bd"/><stop offset=".45" stop-color="#486f77"/><stop offset="1" stop-color="#142b38"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#84b9b7" stop-opacity=".30"/><stop offset="1" stop-color="#8db5b5" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="27" height="27" patternUnits="userSpaceOnUse"><path d="M0 27V0h27" stroke="#a3c5c7" opacity=".18" fill="none"/></pattern>
+ <pattern id="grain" width="13" height="11" patternUnits="userSpaceOnUse"><path d="M1 1h1M10 7h1m-8 2h1m6-7h1" stroke="#b4cfd2" opacity=".12" fill="none"/></pattern>
+ <linearGradient id="reflection" x2="0" y2="1"><stop stop-color="#bfd9d6" stop-opacity=".25"/><stop offset="1" stop-color="#bfd9d6" stop-opacity="0"/></linearGradient>
+</defs>
+<rect width="800" height="465" fill="url(#sea)"/>
+<ellipse cx="472" cy="242" rx="397" ry="240" fill="url(#glow)"/>
+<rect x="28" y="31" width="744" height="396" rx="3" fill="url(#grid)"/>
+<rect width="800" height="465" fill="url(#grain)"/>
+<path d="M28 31h26m-26 0v26m744-26h-26m26 0v26M28 427h26m-26 0v-26m744 26h-26m26 0v-26" stroke="#b4d6d5" opacity=".55" stroke-width="1" fill="none"/>
+<g fill="none" stroke="#94c5c6" stroke-width="1.05" opacity=".51">
+<path d="M0 389c148-36 158 3 290-27 128-25 174-1 295-28 89-22 157-20 215-45M0 405c141-37 169 7 314-20 131-26 173 0 287-24 85-18 150-19 199-37M0 430c129-39 173 6 328-19 137-28 183 4 296-29 76-18 108-11 176-34"/>
+<path d="M41 195h721m0 133H43" stroke-dasharray="6 7" opacity=".37"/>
+<path d="M133 76h474m-474 0v15m474-15v15" stroke-dasharray="3 5" opacity=".36"/>
+</g>
+<path d="M67 345q156-12 260-15l219 2q118 6 198 33l-8 18q-87-16-210-8l-281-2-173-11Z" fill="url(#reflection)"/>
+<ellipse cx="380" cy="331" rx="311" ry="20" fill="#081821" opacity=".29"/>
+<g transform="translate(0 18)">
+<path d="M90 297L117 263Q159 245 239 244L348 243Q517 248 603 225l91-31 20 5-12 24-61 75-28 18-69 9-323 1-69-6-43-10Z" fill="url(#hull)" stroke="#a6c5c8" stroke-width="1.55"/>
+<path d="M98 292l48 12 392 3 77-9 72-54 16-22-44 31-72 23-394 7-69-8Z" fill="#203843"/>
+<path d="M164 267l20-17 42-7 34-39 17-66 23-13 114-2 73 12 25 55 47 28 48 8-17 13-34 10-337 10Z" fill="url(#house)" stroke="#afbfc0" stroke-width="1.4"/>
+<path d="M211 248l32-16 38-32 5-36 179-10 38 42 43 36-102 5-111 3Z" fill="#789598" opacity=".74"/>
+<path d="M273 182l237 1-12-21-30-21-153-1-25 8Z" fill="#152f3a" stroke="#9abdc4" stroke-width="1.2"/>
+<path d="M289 180l12-28 17-3h149l24 17 5 12-44-1-28-4-78 1-17 6Z" fill="url(#glass)"/>
+<path d="M347 144l-3 38m53-41v41m49-40 9 40" stroke="#c2d3d0" opacity=".77"/>
+<path d="M258 149l13-17 37-13 140 2 37 14-17 5-151-4-26 8Z" fill="#e3e2ca" stroke="#c0c2a8" stroke-width="1.25"/>
+<path d="M343 120L358 79l25-1 8 42m-42-16 41-5m-31-20v-14m-16 5h52m-32-12V44m16 29V52" stroke="#a8c8c4" fill="none" stroke-width="1.2"/>
+<path d="M188 244l13-26h47m-27 0-1 15m199-36v33m-18-34 36 1v35m-31-25 22 1" stroke="#dfcfab" fill="none" stroke-width="1.15"/>
+<path d="M553 253q69-12 139-47l8 7-49 61-26 13-43 7-428 5-20-10 43-2Z" fill="#e9ad6c" opacity=".8"/>
+<path d="M253 245l35-4 21-25h26v29m163-19v13m32-9v7m-396 16 33-1" stroke="#f0d8b4" fill="none" stroke-width="1.25"/>
+<path d="M103 304q62 20 173 17h256q59-1 101-13" stroke="#bfd4d2" opacity=".54" fill="none"/>
+</g>
+<path d="M53 349q85-10 171-5l287-5q122-3 208 14M28 359q101-5 127-3m377 1 127-5m-287 21-146 4" stroke="#b1d4d3" opacity=".56" fill="none"/>
+<g fill="#cae0de" font-family="ui-monospace,monospace" font-size="11" letter-spacing="2"><text x="47" y="54">1551 / PILOT</text><text x="47" y="409">NEXUS MARINE / ILLUSTRATIVE PROFILE</text></g>
+<g stroke="#efb372" stroke-width="1.2" fill="none"><path d="M705 81h35v19m-17-19v19"/><circle cx="723" cy="107" r="4"/></g>
+</svg>

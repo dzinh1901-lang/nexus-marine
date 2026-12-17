@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 465" role="img"><title>Illustrative 1771 transfer tender profile</title><desc>Low open tender with a sheltered helm, clean sheer and an open aft boarding area. Concept only.</desc>
+<defs>
+ <linearGradient id="sea" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#0b2231"/><stop offset="1" stop-color="#256473"/></linearGradient>
+ <linearGradient id="hull" x2="0" y2="1"><stop stop-color="#8fa9a3"/><stop offset=".38" stop-color="#526f71"/><stop offset="1" stop-color="#233b42"/></linearGradient>
+ <linearGradient id="house" x2="0" y2="1"><stop stop-color="#d8dfd0"/><stop offset=".43" stop-color="#aabdb6"/><stop offset="1" stop-color="#53777a"/></linearGradient>
+ <linearGradient id="glass" x2="1" y2="1"><stop stop-color="#375e6b"/><stop offset=".41" stop-color="#9fc1bd"/><stop offset=".45" stop-color="#486f77"/><stop offset="1" stop-color="#142b38"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#84b9b7" stop-opacity=".30"/><stop offset="1" stop-color="#8db5b5" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="27" height="27" patternUnits="userSpaceOnUse"><path d="M0 27V0h27" stroke="#a3c5c7" opacity=".18" fill="none"/></pattern>
+ <pattern id="grain" width="13" height="11" patternUnits="userSpaceOnUse"><path d="M1 1h1M10 7h1m-8 2h1m6-7h1" stroke="#b4cfd2" opacity=".12" fill="none"/></pattern>
+ <linearGradient id="reflection" x2="0" y2="1"><stop stop-color="#bfd9d6" stop-opacity=".25"/><stop offset="1" stop-color="#bfd9d6" stop-opacity="0"/></linearGradient>
+</defs>
+<rect width="800" height="465" fill="url(#sea)"/>
+<ellipse cx="472" cy="242" rx="397" ry="240" fill="url(#glow)"/>
+<rect x="28" y="31" width="744" height="396" rx="3" fill="url(#grid)"/>
+<rect width="800" height="465" fill="url(#grain)"/>
+<path d="M28 31h26m-26 0v26m744-26h-26m26 0v26M28 427h26m-26 0v-26m744 26h-26m26 0v-26" stroke="#b4d6d5" opacity=".55" stroke-width="1" fill="none"/>
+<g fill="none" stroke="#94c5c6" stroke-width="1.05" opacity=".51">
+<path d="M0 389c148-36 158 3 290-27 128-25 174-1 295-28 89-22 157-20 215-45M0 405c141-37 169 7 314-20 131-26 173 0 287-24 85-18 150-19 199-37M0 430c129-39 173 6 328-19 137-28 183 4 296-29 76-18 108-11 176-34"/>
+<path d="M41 195h721m0 133H43" stroke-dasharray="6 7" opacity=".37"/>
+<path d="M133 76h474m-474 0v15m474-15v15" stroke-dasharray="3 5" opacity=".36"/>
+</g>
+<path d="M67 345q156-12 260-15l219 2q118 6 198 33l-8 18q-87-16-210-8l-281-2-173-11Z" fill="url(#reflection)"/>
+<ellipse cx="380" cy="331" rx="311" ry="20" fill="#081821" opacity=".29"/>
+<g transform="translate(0 18)">
+<path d="M86 306l34-39 56-13 83-1 91 1q202-4 338-62l18 13-14 25-49 51-54 30-74 20-280 1-90-9Z" fill="url(#hull)" stroke="#b7cece" stroke-width="1.55"/>
+<path d="M104 304l55 10 102 5 252-2 78-15 50-23 49-50-65 41-71 18-392 6Z" fill="#233d46"/>
+<path d="M175 255l22-27 53-5 22 17 28-2 27-34 11-46 18-13 78 11 9 15-12 35 19 31 58 3 31-11 72-10-17 13-58 12-147 15-123-4Z" fill="url(#house)" stroke="#bbcecb" stroke-width="1.4"/>
+<path d="M337 161l17-14 79 9 8 14-12 30-101 3Z" fill="url(#glass)" stroke="#a6c7c9" stroke-width="1.25"/>
+<path d="M386 157l-7 44m27-44l-4 42" stroke="#d2ded8" fill="none" stroke-width="1.1"/>
+<path d="M204 234l53-4 12 11-71 7 6-14Zm83 11 25-9 11-14 15 2-11 20Zm185-4 80-11 29-1-26 11-60 8Z" fill="#c39b70"/>
+<path d="M183 269l297-2 82-8q74-15 133-55l5 5-7 11-46 29-52 23-63 14-306 11-72-5-28-9 19-5Z" fill="#d5b18a" opacity=".78"/>
+<path d="M124 306l85 15 113 2h167m-368-57 47-7m116-19 17-40m203 41-6-8m44-3 24-9 67-17" stroke="#edf0d7" fill="none" opacity=".72" stroke-width="1.2"/>
+</g>
+<path d="M53 349q85-10 171-5l287-5q122-3 208 14M28 359q101-5 127-3m377 1 127-5m-287 21-146 4" stroke="#b1d4d3" opacity=".56" fill="none"/>
+<g fill="#cae0de" font-family="ui-monospace,monospace" font-size="11" letter-spacing="2"><text x="47" y="54">1771 / TRANSFER</text><text x="47" y="409">NEXUS MARINE / ILLUSTRATIVE PROFILE</text></g>
+<g stroke="#efb372" stroke-width="1.2" fill="none"><path d="M705 81h35v19m-17-19v19"/><circle cx="723" cy="107" r="4"/></g>
+</svg>
