@@ -31,7 +31,7 @@ export function navigation({isHome=false,path=''}={}) {
    <div class="menu-fleet-row">${link('Fleet','/vessels',path,'menu-major')}<button type="button" class="button menu-fleet-toggle" aria-expanded="false" aria-controls="menu-fleet-links" aria-label="Browse fleet categories"><span aria-hidden="true">+</span></button></div>
    <nav id="menu-fleet-links" class="menu-fleet-links" aria-label="Fleet categories" hidden>${fleetLinks.map(([label,href])=>link(label,href,path)).join('')}</nav>
    <nav class="menu-major-links" aria-label="Showroom navigation">${items.slice(1).map(([label,href])=>link(label+arrow,href,path,'menu-major')).join('')}</nav>
-   <div class="menu-bottom"><p>Vessels designed around the work.<br>Private concept review.</p><a href="${enquiry}">Enquiry${arrow}</a><a href="/privacy">Preview privacy</a></div>
+   <div class="menu-bottom"><p>Vessels designed around the work.<br>Concept review.</p><a href="${enquiry}">Enquiry${arrow}</a><a href="/privacy">Preview privacy</a></div>
   </div>
  </dialog>`;
 }

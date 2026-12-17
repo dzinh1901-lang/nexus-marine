@@ -119,7 +119,7 @@ const pill = s => '<span class="badge">'+esc(s)+'</span>';
 const crumbs = (extra='') => '<p class="breadcrumbs"><a href="/">Nexus Marine</a> / '+extra+'</p>';
 const action = (to,label,style='dark') => '<a class="button '+style+'" href="'+esc(to)+'">'+esc(label)+'</a>';
 const titleBlock = (sub,title,desc,crumb='') => '<section class="inner-hero section"><div class="shell">'+crumb+'<p class="kicker">'+esc(sub)+'</p><h1>'+esc(title)+'</h1><p class="lead">'+esc(desc)+'</p></div></section>';
-const catalogueDisclaimer = 'Private concept catalogue. Lengths retain their original reference basis; all technical values are provisional unless explicitly released.';
+const catalogueDisclaimer = 'Concept catalogue. Lengths retain their original reference basis; all technical values are provisional unless explicitly released.';
 
 const deps = {
  pilot: 'M20 90h303l38-18 20 5-40 34H63L25 103zM94 89l33-12 13-30h105l52 42zM154 48l10-13h81l11 13M191 35V16m-19 7h38',
@@ -184,7 +184,7 @@ function finder(url, ckey) {
 
 function scrollCatalogue() {
  const chapters=categories.map((c,i)=>'<section class="section catalogue-chapter" id="'+c.key+'"><div class="shell"><p class="kicker">Chapter '+String(i+1).padStart(2,'0')+'</p><h2>'+esc(c.label)+'</h2><p>'+esc(c.description)+'</p>'+action('/catalogue/'+c.key+'/1','Read chapter page by page')+wrapGrid(groupModels(c.key))+'</div></section>').join('');
- return {title:'Fleet catalogue',html:titleBlock('Catalogue / R04 basis','Fleet catalogue','One full scroll or one spread at a time. Both modes open the same private model studies.',crumbs('Catalogue'))+
+ return {title:'Fleet catalogue',html:titleBlock('Catalogue / R04 basis','Fleet catalogue','One full scroll or one spread at a time. Both modes open the same model studies.',crumbs('Catalogue'))+
  '<div class="shell"><p class="muted catalogue-note">'+esc(catalogueDisclaimer)+'</p>'+chapterMenu('','/catalogue')+'</div>'+chapters};
 }
 
@@ -242,7 +242,7 @@ function detail(m) {
  '<section class="section" id="arrangement"><div class="shell"><p class="kicker">Design intent</p><h2>Inspect the working arrangement</h2><div class="grid vessel-details">'+entries.map(([h,t],i)=>'<details class="card"'+(i===0?' open':'')+'><summary>'+esc(h)+'</summary><p>'+esc(t)+'</p></details>').join('')+
  '</div></div></section>'+(m.slug==='tx18m-hf'?tx18Views:'')+'<section class="section" id="specifications"><div class="shell"><p class="kicker">Engineering evidence</p><h2>Model specifications</h2><div class="table-scroll" tabindex="0" role="region" aria-label="Model specification table"><table class="spec-table"><caption>Study and target values are not certified results.</caption><thead><tr><th scope="col">Field</th><th scope="col">Value and basis</th><th scope="col">Status</th><th scope="col">Source</th></tr></thead><tbody>'+
  facts.map(([k,v,s,p])=>'<tr><th scope="row">'+esc(k)+'</th><td>'+esc(v)+'</td><td>'+pill(s)+'</td><td>'+esc(p)+'</td></tr>').join('')+'</tbody></table></div></div></section>'+
- '<section class="section" id="model-limitations"><div class="shell"><p class="kicker">Private development record</p><h2>Release status</h2><p>'+esc(catalogueDisclaimer)+'</p><p>Legacy reference: '+esc(m.legacy)+'. Display name is not a new engineering identifier.</p>'+marketGate(m)+'</div></section>'+
+ '<section class="section" id="model-limitations"><div class="shell"><p class="kicker">Development record</p><h2>Release status</h2><p>'+esc(catalogueDisclaimer)+'</p><p>Legacy reference: '+esc(m.legacy)+'. Display name is not a new engineering identifier.</p>'+marketGate(m)+'</div></section>'+
  (groupModels(m.category).length>1?'<section class="section"><div class="shell"><p class="kicker">Same family</p><h2>Related vessel studies</h2>'+wrapGrid(groupModels(m.category).filter(x=>x!==m).slice(0,3))+'</div></section>':'')};
 }
 

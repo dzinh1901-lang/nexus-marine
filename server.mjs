@@ -2,10 +2,10 @@ import { createServer } from 'node:http';
 import { readFile, mkdir } from 'node:fs/promises';
 import { resolve, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { models, renderFleet } from './fleet.mjs';
+import { models } from './fleet.mjs';
 import { createIntake } from './intake.mjs';
-import { wrap, home, renderUtility } from './shell.mjs';
-import { campaign } from './campaign.mjs';
+import { wrap } from './shell.mjs';
+import { respond, setPageHeaders } from './showroom.mjs';
 
 const allowedAsset = /^\/(?:site\.(?:css|js)|catalogue-editorial\.css|campaign\.js|media\/[a-z0-9-]+\.(?:svg|webp|webm|mp4|vtt|woff))$/;
 const contentTypes={woff:'font/woff',css:'text/css; charset=utf-8',js:'text/javascript; charset=utf-8',svg:'image/svg+xml',webp:'image/webp',webm:'video/webm',mp4:'video/mp4',vtt:'text/vtt; charset=utf-8'};
@@ -18,11 +18,7 @@ export async function makeServer({dbPath=resolve(root,'.data/requests.sqlite'),s
  const intake=await createIntake({dbPath,staffPassword,models,wrap});
  const server=createServer(async(req,res)=>{
   try{
-   res.setHeader('X-Robots-Tag','noindex, nofollow');
-   res.setHeader('Cache-Control','private, no-store');
-   res.setHeader('X-Content-Type-Options','nosniff');
-   res.setHeader('Referrer-Policy','no-referrer');
-   res.setHeader('Content-Security-Policy',"default-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'self'; form-action 'self'");
+   setPageHeaders(res);
    const url=new URL(req.url,'http://'+(req.headers.host??'localhost'));
    if(allowedAsset.test(url.pathname)&&req.method==='GET'){
     try{
@@ -47,11 +43,7 @@ export async function makeServer({dbPath=resolve(root,'.data/requests.sqlite'),s
     }catch{return send(res,404,'Not found','text/plain');}
    }
    if(await intake(req,res,url))return;
-   if(req.method!=='GET'&&req.method!=='HEAD'){res.setHeader('Allow','GET, HEAD');return send(res,405,'Method not allowed','text/plain');}
-   if(url.pathname==='/robots.txt')return send(res,200,'User-agent: *\nDisallow: /\n','text/plain');
-   const page=url.pathname==='/'?home:url.pathname==='/stories/the-pilot-run'?campaign:await renderFleet(url)??renderUtility(url.pathname);
-   if(page)return send(res,200,wrap(page.title,page.html,url.pathname));
-   return send(res,404,wrap('Page not found','<section class="section shell"><h1>Page not found</h1><a href="/vessels" class="button">Return to the fleet</a></section>'));
+   return await respond(req,res,url);
   }catch(err){
    console.error('Request error',err?.code??err?.name??'Unknown');
    if(!res.headersSent)send(res,500,wrap('Preview unavailable','<section class="section shell"><h1>Preview temporarily unavailable.</h1><p>No confirmation was issued. Please try again.</p></section>'));else res.end();

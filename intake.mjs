@@ -1,43 +1,16 @@
+import { esc, routeFor, versionOf, page, formPage } from './enquiry-form.mjs';
 import { createHash, createHmac, randomBytes, timingSafeEqual } from 'node:crypto';
 import { mkdirSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { DatabaseSync } from 'node:sqlite';
 
-const ENTITY = Object.freeze({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'});
-const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ENTITY[c]);
 const MAX_FORM = 14_000;
 const MAX_FORM_AGE = 48 * 60 * 60 * 1000;
 const NO_INTAKE = new Set(['electric-foil', 'et26']);
 const CONSENT_REV = 'NM-R01-ENQUIRY-01';
-const consentCopy = 'I agree that Nexus Marine can use these details to assess this enquiry.';
-const routeFor = model => '/models/' + encodeURIComponent(model.slug) + '/request';
 const withoutControls = value => !/[\u0000-\u0008\u000B\u000C\u000E-\u001F\u007F]/u.test(value);
 const stableEqual = (a, b) => timingSafeEqual(createHash('sha256').update(String(a)).digest(), createHash('sha256').update(String(b)).digest());
 const createRef = () => 'NM-' + randomBytes(7).toString('hex').toUpperCase();
-
-function versionOf(model) {
-  return [model.revision, model.sourceRevision, model.catalogueRevision].find(value => typeof value === 'string' && value.trim().length > 0) || 'R04 concept catalogue / R02 naming';
-}
-
-function namesFor(model) {
-  const category = [model.category, model.slug].join(' ').toLowerCase();
-  if (/tender|chase/.test(category)) return [
-    'Tender mission and host vessel / berth',
-    'Example: ship-to-shore guest transfers; shore berthed or carried. Include indicative garage or lift limits only if already known.',
-  ];
-  if (/pilot/.test(category)) return [
-    'Pilotage duty and operating waters',
-    'Example: harbour or coastal approach; transfer-side requirement, exposure and expected duty cycle.',
-  ];
-  if (/fish/.test(category)) return [
-    'Fishing or day-boat use and waters',
-    'Example: offshore day fishing; typical gear, regional waters, and marina berth or road-transfer requirement.',
-  ];
-  return [
-    'Intended use and operating conditions',
-    'Example: harbour service; operating waters, landing or boarding needs and typical payload.',
-  ];
-}
 
 function noHeaders() {
   return {
@@ -99,37 +72,6 @@ function formData(params) {
   if (!values.mission) errors.push('Describe the intended use in a few words.');
   if (values.consent !== 'yes') errors.push('Confirm consent before submitting the enquiry.');
   return { values, errors };
-}
-
-function page(model, body) {
-  return '<section class="section"><div class="shell"><p class="kicker">Private review · Interest only</p>'
-    + '<h1>' + esc(model.name) + '</h1>' + body + '</div></section>';
-}
-
-function formPage(model, token, values = {}, errors = []) {
-  const [missionLabel, missionHelp] = namesFor(model);
-  const field = (label, key, max, extra='') => '<div class="field"><label for="' + key + '">' + label + '</label>'
-    + '<input id="' + key + '" name="' + key + '" maxlength="' + max + '" value="' + esc(values[key]) + '" ' + extra + '></div>';
-  const errorSummary = errors.length ? '<div class="card" role="alert"><h2>Check your enquiry</h2><ul>'
-    + errors.map(item=>'<li>'+esc(item)+'</li>').join('') + '</ul></div>' : '';
-  return page(model, '<p class="lead">Register interest in this vessel study. In this preview, enquiries are saved to the private staff queue; no email, quote, reservation or order is sent.</p>'
-    + '<p>' + esc(model.length) + ' · ' + esc(versionOf(model)) + '</p>'
-    + '<p>Use sample data when testing. Do not enter sensitive, financial or customer data.</p>'
-    + errorSummary
-    + '<form class="card intake-form" method="post" action="' + esc(routeFor(model)) + '">'
-    + '<input type="hidden" name="request_key" value="' + esc(token) + '">'
-    + '<div class="grid">'
-    + field('Full name','name',100,'autocomplete="name" required')
-    + field('Email','email',254,'type="email" autocomplete="email" required')
-    + field('Organisation (optional)','organisation',150,'autocomplete="organization"')
-    + field('Operating market / region','market',100,'required')
-    + '</div><div class="field"><label for="mission">' + esc(missionLabel) + '</label>'
-    + '<p id="mission-hint">' + esc(missionHelp) + '</p>'
-    + '<textarea id="mission" name="mission" rows="5" maxlength="2000" aria-describedby="mission-hint" required>' + esc(values.mission) + '</textarea></div>'
-    + '<p><label class="consent"><input type="checkbox" name="consent" value="yes"'
-    + (values.consent === 'yes' ? ' checked' : '') + ' required> ' + consentCopy + '</label></p>'
-    + '<button type="submit" class="button">Register interest</button></form>'
-    + '<p><a href="/models/' + esc(encodeURIComponent(model.slug)) + '">Back to vessel</a></p>');
 }
 
 function makeStore(dbPath) {
