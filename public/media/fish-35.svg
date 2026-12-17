@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 465" role="img"><title>Illustrative centre-console fishing boat profile</title><desc>Centre-console fishing concept showing a shaded helm, open cockpit and compact propulsion silhouettes. Concept only.</desc>
+<defs>
+ <linearGradient id="sea" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#0b2231"/><stop offset="1" stop-color="#256473"/></linearGradient>
+ <linearGradient id="hull" x2="0" y2="1"><stop stop-color="#8fa9a3"/><stop offset=".38" stop-color="#526f71"/><stop offset="1" stop-color="#233b42"/></linearGradient>
+ <linearGradient id="house" x2="0" y2="1"><stop stop-color="#d8dfd0"/><stop offset=".43" stop-color="#aabdb6"/><stop offset="1" stop-color="#53777a"/></linearGradient>
+ <linearGradient id="glass" x2="1" y2="1"><stop stop-color="#375e6b"/><stop offset=".41" stop-color="#9fc1bd"/><stop offset=".45" stop-color="#486f77"/><stop offset="1" stop-color="#142b38"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#84b9b7" stop-opacity=".30"/><stop offset="1" stop-color="#8db5b5" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="27" height="27" patternUnits="userSpaceOnUse"><path d="M0 27V0h27" stroke="#a3c5c7" opacity=".18" fill="none"/></pattern>
+ <pattern id="grain" width="13" height="11" patternUnits="userSpaceOnUse"><path d="M1 1h1M10 7h1m-8 2h1m6-7h1" stroke="#b4cfd2" opacity=".12" fill="none"/></pattern>
+ <linearGradient id="reflection" x2="0" y2="1"><stop stop-color="#bfd9d6" stop-opacity=".25"/><stop offset="1" stop-color="#bfd9d6" stop-opacity="0"/></linearGradient>
+</defs>
+<rect width="800" height="465" fill="url(#sea)"/>
+<ellipse cx="472" cy="242" rx="397" ry="240" fill="url(#glow)"/>
+<rect x="28" y="31" width="744" height="396" rx="3" fill="url(#grid)"/>
+<rect width="800" height="465" fill="url(#grain)"/>
+<path d="M28 31h26m-26 0v26m744-26h-26m26 0v26M28 427h26m-26 0v-26m744 26h-26m26 0v-26" stroke="#b4d6d5" opacity=".55" stroke-width="1" fill="none"/>
+<g fill="none" stroke="#94c5c6" stroke-width="1.05" opacity=".51">
+<path d="M0 389c148-36 158 3 290-27 128-25 174-1 295-28 89-22 157-20 215-45M0 405c141-37 169 7 314-20 131-26 173 0 287-24 85-18 150-19 199-37M0 430c129-39 173 6 328-19 137-28 183 4 296-29 76-18 108-11 176-34"/>
+<path d="M41 195h721m0 133H43" stroke-dasharray="6 7" opacity=".37"/>
+<path d="M133 76h474m-474 0v15m474-15v15" stroke-dasharray="3 5" opacity=".36"/>
+</g>
+<path d="M67 345q156-12 260-15l219 2q118 6 198 33l-8 18q-87-16-210-8l-281-2-173-11Z" fill="url(#reflection)"/>
+<ellipse cx="380" cy="331" rx="311" ry="20" fill="#081821" opacity=".29"/>
+<g transform="translate(0 18)">
+<path d="M100 303l19-43 143-15 164 2q141-9 264-57l14 8-12 30-58 61-68 31-133 14-206-4-100-13Z" fill="url(#hull)" stroke="#b6ccca" stroke-width="1.5"/>
+<path d="M120 302l102 15 190 2 147-17 77-28 53-47-61 40-62 21-72 12-338-7Z" fill="#293f47"/>
+<path d="M125 260l82-18 79 1 32-35 42-10 15-29 42-8 30 18 26 49 99 3 31-7 32-5-30 17-61 13-179 17-110-3Z" fill="url(#house)" stroke="#b8c6c4" stroke-width="1.35"/>
+<path d="M358 209l15-33 44-8 26 14 12 24-60 8Z" fill="url(#glass)" stroke="#9fbdc3" stroke-width="1.2"/>
+<path d="M328 241l24-93m83-4 25 84m-95-67 57-8m-4 55 10 39m-59-43-11 40" fill="none" stroke="#d3ddd5" stroke-width="2.45"/>
+<path d="M304 154l20-14 124-14 43 9-4 9-46 7-117 12-19-1Z" fill="#d7dfd3" stroke="#85a2a8" stroke-width="1.1"/>
+<path d="M370 136l17-44 3-24m25 62l24-43m-126 66-17-12m-17 100-13-38m-37 37-22-41m-25 46-12-38" stroke="#d2e0d7" fill="none" stroke-width="1.3"/>
+<path d="M105 265l-22-14-13 7 4 38 12 8 4 22 26 4 6-9-18-13-4-12Zm20 6-20-16-8 4 4 36 13 5 2 22 24 1 3-7-18-11-3-12Z" fill="#2d4147" stroke="#a5bdc1" stroke-width="1.35"/>
+<path d="M132 270l241-2 115-6 88-15 73-25 51-25-3 14-59 33-72 22-73 16-268 13-108-7-14-10Z" fill="#d9a872" opacity=".82"/>
+<path d="M129 267l56-11 56-3m270 10 78-15 54-24m-449 74 55 4 87 2" stroke="#e1d3ad" opacity=".68" fill="none" stroke-width="1.2"/>
+</g>
+<path d="M53 349q85-10 171-5l287-5q122-3 208 14M28 359q101-5 127-3m377 1 127-5m-287 21-146 4" stroke="#b1d4d3" opacity=".56" fill="none"/>
+<g fill="#cae0de" font-family="ui-monospace,monospace" font-size="11" letter-spacing="2"><text x="47" y="54">5353 / FISHER</text><text x="47" y="409">NEXUS MARINE / ILLUSTRATIVE PROFILE</text></g>
+<g stroke="#efb372" stroke-width="1.2" fill="none"><path d="M705 81h35v19m-17-19v19"/><circle cx="723" cy="107" r="4"/></g>
+</svg>
