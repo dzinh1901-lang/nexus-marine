@@ -22,7 +22,7 @@ const modelRows = [
  ['pilot-13','1331 Pilot','pilot-boats','Pilot 13','13.20 m bare hull','Harbour pilot','34, 36–37','Shaft or pod alternatives under study'],
  ['pilot-15','1551 Pilot','pilot-boats','Pilot 15','15.00 m bare hull','Channel and coastal pilot','35–37','Twin IPS baseline; shaft alternative under study'],
  ['pilot-18','1881 Pilot','pilot-boats','Pilot 18','17.50 m bare hull','Offshore pilot','38, 40–41','Twin inboards under study'],
- ['pilot-22','2222 Pilot','pilot-boats','Pilot 22','22.00 m bare hull','Offshore pilot','39–41','Propulsion not released'],
+ ['pilot-22','1212 Pilot','pilot-boats','Pilot 22','21.00 m nominal design length','Offshore pilot','39–41','Propulsion not released'],
  ['harbour-31','1313 Harbour','harbour-cabin','Harbour 31','9.45 m nominal length','Port inspection','45, 48–49','Outboard study'],
  ['service-36','6363 Service','harbour-cabin','Service 36','11.00 m study length','Port service','46, 48–49','Propulsion not released'],
  ['response-42','2424 Response','harbour-cabin','Response 42','12.80 m study length','Civilian rescue support','47–49','Propulsion not released'],
@@ -114,7 +114,7 @@ const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>'
 const href = m => m.track === 'research' ? '/research/' + m.slug : '/models/' + m.slug;
 const groupModels = key => models.filter(m => m.category === key);
 const brief = m => editorial[m.slug]?.intro || m.role + ' concept. Review the intended duty, loading and approval route before fixing the layout or specifying equipment.';
-const evidence = m => m.slug==='tx18m-hf' ? 'TX18M HF R04 exterior review' : 'Fleet Catalogue R04 pp. '+m.pages;
+const evidence = m => m.slug==='tx18m-hf' ? 'TX18M HF R04 exterior review' : m.slug==='pilot-22' ? '1212 Pilot 21 m design brief; legacy 22 m pages are historical' : 'Fleet Catalogue R04 pp. '+m.pages;
 const pill = s => '<span class="badge">'+esc(s)+'</span>';
 const crumbs = (extra='') => '<p class="breadcrumbs"><a href="/">Nexus Marine</a> / '+extra+'</p>';
 const action = (to,label,style='dark') => '<a class="button '+style+'" href="'+esc(to)+'">'+esc(label)+'</a>';
