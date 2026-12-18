@@ -38,7 +38,7 @@ test('hosted showroom renders the R06 fleet, every catalogue spread and repeated
   }
   const search = await get('/vessels?q=Pilot+15');
   assert.match(search.html, /1551 Pilot/);
-  assert.doesNotMatch(search.html, /5353 Fisher/);
+  assert.doesNotMatch(search.html, /1357 Fisher/);
   const comparison = (await get('/compare?m=pilot-15&m=1771&m=fish-35')).html.split('<table')[1];
   for (const term of ['15.00 m bare hull', '7.10 m overall', '10.60 m concept length']) {
     assert.ok(comparison.includes(term));

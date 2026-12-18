@@ -12,7 +12,7 @@ const modelRows = [
  ['1771','1771','tenders-chase','1771','7.10 m overall','Ship-to-shore transfer tender','05, 07–08','Single inboard diesel waterjet study'],
  ['1771-carbon','1771 Carbon','tenders-chase','1771 Carbon','8.50 m nominal overall','Guest tender','06, 07–08','Single inboard diesel waterjet study'],
  ['cb42','2424 Chase','tenders-chase','CB42','12.80 m hull only','Open chase boat','10–12','Twin outboard study'],
- ['fish-35','5353 Fisher','sportfishing','Fish 35','10.60 m concept length','Coastal fishing walkaround','15, 18–19','Twin outboard study'],
+ ['fish-35','1357 Fisher','sportfishing','Fish 35','10.60 m concept length','Coastal fishing walkaround','15, 18–19','Twin outboard study'],
  ['sf38','8383 Sportfisher','sportfishing','SF38','11.58 m hull only','Offshore centre console','16, 18–19','Triple outboard study'],
  ['sf44','4444 Sportfisher','sportfishing','SF44','13.41 m hull only','Offshore centre console','17–19','Quad outboard study'],
  ['jt71-p','1717 Harbour Transfer','maritime-safety','JT71-P','7.10 m overall study','Civilian harbour transfer','23, 26–29','Single inboard diesel waterjet study'],
@@ -143,7 +143,7 @@ const mediaAltByModel = {
  '1771':'Quarter-view concept illustration of the open 1771 transfer tender.',
  '1771-carbon':'Quarter-view concept illustration of 1771 Carbon underway.',
  'pilot-15':'Side-profile concept illustration of 1551 Pilot in coastal waters.',
- 'fish-35':'Illustrative profile of the 5353 Fisher concept.'
+ 'fish-35':'Illustrative profile of the 1357 Fisher concept.'
 };
 const vesselArt = (m,large=false) => {
  const s=profileOf(m.category);
@@ -160,7 +160,7 @@ const chapterMenu = (selected='',base='/vessels') => '<nav class="chapter-nav" a
  categories.map(c=>'<a href="'+(base==='/catalogue'?'#'+c.key:base+'/'+c.key)+'"'+(selected===c.key?' aria-current="page"':'')+'>'+esc(c.label)+'</a>').join('')+'</nav>';
 const normalised = value => String(value).toLowerCase().normalize('NFKD').replace(/[^a-z0-9]+/g,' ').trim();
 const matchModel = (m,query) => {
- const hay = normalised([m.name,m.legacy,m.slug,m.role,m.categoryName,m.length,m.propulsion].join(' '));
+ const hay = normalised([m.name,m.legacy,m.slug,m.slug==='fish-35'?'5353 Fisher':'',m.role,m.categoryName,m.length,m.propulsion].join(' '));
  return normalised(query).split(/\s+/).every(t => hay.includes(t));
 };
 

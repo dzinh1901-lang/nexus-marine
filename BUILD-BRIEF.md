@@ -33,7 +33,7 @@ Private input: Nexus Marine Fleet Catalogue R04, pp. 3 and 61–62. It contains 
 | Tenders & chase | 1771 | **1771** | 7.10 m overall | Legacy signature; 7.1 m family origin |
 | Tenders & chase | 1771 Carbon | **1771 Carbon** | 8.50 m nominal overall | Retain family name; not a 7.1 m hull |
 | Tenders & chase | CB42 | **2424 Chase** | 12.80 m hull only | 42 ft class |
-| Sportfishing | Fish 35 | **5353 Fisher** | 10.60 m concept length | 35 ft class |
+| Sportfishing | Fish 35 | **1357 Fisher** | 10.60 m concept length | 35 ft class |
 | Sportfishing | SF38 | **8383 Sportfisher** | 11.58 m hull only | 38 ft class |
 | Sportfishing | SF44 | **4444 Sportfisher** | 13.41 m hull only | 44 ft class |
 | Maritime safety & support | JT71-P | **1717 Harbour Transfer** | 7.10 m overall study | 7.1 m → 71 decimetres; repeat reversed 71 |
@@ -64,7 +64,7 @@ ET26 is already **2662 Electric Tug**, so do not create a second entity. The fol
 | ES24 | **2442 Electric Service** | 24 class suggested by study ID; length to verify |
 | EF30 | **3003 Electric Ferry** | 30 class suggested by study ID; length to verify |
 
-Use the new display name on every high-level surface and the immutable working slug for lookup. The accompanying register is authoritative for labels and aliases. Lead with 1551 Pilot, 1771 and 5353 Fisher for three different buyer journeys; this is a private review, not a decision about commercial availability. Prove the find → understand evidence → submit → receipt → staff queue path with a duplicate-retry check before optional portal, dealer or registration features.
+Use the new display name on every high-level surface and the immutable working slug for lookup. The accompanying register is authoritative for labels and aliases. Lead with 1551 Pilot, 1771 and 1357 Fisher for three different buyer journeys; this is a private review, not a decision about commercial availability. Prove the find → understand evidence → submit → receipt → staff queue path with a duplicate-retry check before optional portal, dealer or registration features.
 
 ### 4. Routes and navigation
 
