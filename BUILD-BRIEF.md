@@ -43,7 +43,7 @@ Private input: Nexus Marine Fleet Catalogue R04, pp. 3 and 61–62. It contains 
 | Pilot boats | Pilot 13 | **1331 Pilot** | 13.20 m bare hull | 13 m class |
 | Pilot boats | Pilot 15 | **1551 Pilot** | 15.00 m bare hull | 15 m class |
 | Pilot boats | Pilot 18 | **1881 Pilot** | 17.50 m bare hull | 18 m class |
-| Pilot boats | Pilot 22 | **2222 Pilot** | 22.00 m bare hull | 22 m class |
+| Pilot boats | Pilot 22 (legacy) | **1212 Pilot** | 21.00 m nominal design length | 21 m class |
 | Harbour & cabin | Harbour 31 | **1313 Harbour** | 9.45 m nominal length | 31 ft class |
 | Harbour & cabin | Service 36 | **6363 Service** | 11.00 m study length | 36 ft class |
 | Harbour & cabin | Response 42 | **2424 Response** | 12.80 m study length | 42 ft class |
