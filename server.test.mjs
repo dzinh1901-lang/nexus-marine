@@ -17,7 +17,7 @@ test('standalone private fleet: entry, all model pages, named comparison and res
  assert.equal(r.status,200);
  assert.match(r.headers.get('x-robots-tag'),/noindex/);
  const h=await r.text();
- assert.match(h,/1551 Pilot/);assert.match(h,/5353 Fisher/);assert.match(h,/\/catalogue/);
+ assert.match(h,/1551 Pilot/);assert.match(h,/1357 Fisher/);assert.match(h,/\/catalogue/);
  for(const path of ['/vessels','/catalogue','/compare','/research/electric-foil','/support','/build-and-delivery','/privacy','/accessibility','/resources']){
   r=await get(path);assert.equal(r.status,200,path);
  }

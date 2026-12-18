@@ -19,7 +19,7 @@ The app binds to localhost by default. Use sample data only. The staff queue is 
 ## Review journeys
 - Homepage → Fleet → search with a new name or original project code → inspect model.
 - Catalogue → scroll chapters or switch to individual spreads → open model → compare up to three models.
-- 1551 Pilot, 1771 and 5353 Fisher have priority editorial detail. Others are still private concepts. ET26 and Electric Foil do not take requests.
+- 1551 Pilot, 1771 and 1357 Fisher have priority editorial detail. Others are still private concepts. ET26 and Electric Foil do not take requests.
 - An interest request is not a quote, order, reservation, booking, or deposit. A successful database write returns a reference; retrying the same signed form does not duplicate the queue entry.
 - R02 naming crosswalk is in `catalogue-names.csv`. Actual technical dimensions retain their original basis. Concept imagery is not approved survey or engineering evidence.
 

@@ -9,7 +9,7 @@ test('R04 portfolio has 20 fleet concepts, two research entries and stable uniqu
  assert.equal(models.filter(m=>m.track==='fleet').length,20);
  assert.equal(models.filter(m=>m.track==='research').length,2);
  assert.equal(findModel('pilot-15').name,'1551 Pilot');
- assert.equal(findModel('fish-35').name,'5353 Fisher');
+ assert.equal(findModel('fish-35').name,'1357 Fisher');
  assert.notEqual(findModel('jt71-p').name,findModel('1771').name);
  assert.equal(findModel('et26').name,'2662 Electric Tug');
 });
@@ -19,7 +19,7 @@ test('canonical detail routes preserve evidence and gate interest vs research',(
   const path=(m.track==='research'?'/research/':'/models/')+m.slug;
   const page=view(path);
   assert.equal(page.title,m.name);
-  assert.match(page.html,m.slug==='tx18m-hf'?/TX18M HF R04 exterior review/:/Fleet Catalogue R04 pp\./);
+  assert.match(page.html,m.slug==='tx18m-hf'?/TX18M HF R04 exterior review/:m.slug==='pilot-22'?/1212 Pilot 21 m design brief/:/Fleet Catalogue R04 pp\./);
   if(!m.canEnquire){
    assert.doesNotMatch(page.html,/\/request"/);
    assert.match(page.html,/No quote, reservation or order request/);
@@ -36,9 +36,14 @@ test('canonical detail routes preserve evidence and gate interest vs research',(
 test('finder filters by previous names, keeps category route distinct and escapes submitted text',()=>{
  const page=view('/vessels?q=Pilot+15');
  assert.ok(page.html.includes('1551 Pilot'));
- assert.ok(!page.html.includes('5353 Fisher'));
+ assert.ok(!page.html.includes('1357 Fisher'));
+ for(const query of ['1357','Fish+35','5353']){
+  const fish=view('/vessels?q='+query);
+  assert.match(fish.html,/1357 Fisher/);
+  assert.match(fish.html,/\/models\/fish-35/);
+ }
  const category=view('/vessels/sportfishing?sort=name');
- assert.ok(category.html.includes('5353 Fisher'));
+ assert.ok(category.html.includes('1357 Fisher'));
  assert.ok(!category.html.includes('1551 Pilot'));
  assert.match(view('/vessels?q=%3Cscript%3E').html,/value="&lt;script&gt;"/);
  assert.doesNotMatch(view('/vessels?q=%3Cscript%3E').html,/<script>/);

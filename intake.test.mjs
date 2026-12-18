@@ -9,7 +9,7 @@ import { createIntake } from './intake.mjs';
 const models = [
   { slug:'pilot-15', name:'1551 Pilot', length:'15.00 m bare hull', revision:'P15 review test', category:'Pilot boats' },
   { slug:'1771', name:'1771', length:'7.10 m overall', category:'Tenders & chase' },
-  { slug:'fish-35', name:'5353 Fisher', length:'10.60 m concept length', category:'Sportfishing' },
+  { slug:'fish-35', name:'1357 Fisher', length:'10.60 m concept length', category:'Sportfishing' },
   { slug:'electric-foil', name:'1331 Foil', category:'Research', research:true },
   { slug:'et26', name:'2662 Electric Tug', category:'Electric towage' },
 ];
